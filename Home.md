@@ -5,7 +5,7 @@
 在現在 (2015 年) 的 OSX 或是 Linux 系統上幾乎都已經預先安裝好 Python2/3 的兩個版本。所以這裡只特別說明在 Windows 系統下如何安裝 Python3.x 的步驟。
 
 1. 使用瀏覽器進入「[https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/) 」，在左邊依你的電腦選擇 x86 (32 位元) 或是 x86-64 (64 位元) 的下載連結。
-![](https://goo.gl/photos/HhHZVDruEnqHBZfb9)
+![](https://lh3.googleusercontent.com/-CsnRgAfFhagO3GiWlghVrwV9EL_DnAMJ-GJNiW3O6GXp0jwxwbpJIpvI3O9knaRCqc_kJORVe5XdRpCPr-F0Lwcs_VQNktD-eocFZzAuW20AeS6xi1IbBFcbW40sic5uBvzU2_UhhNyqTO3mJOyED_9GNl8EC0f7CeAEZorKBsDfEpehVqFjwOm3bnbghh9Ag56iMP6MwpBf8bRuSEqNvg1TcQ7n0ha3JWYBjS6qwC-m6xp9b4n-6ZU_VgbGq4hE2GIrdGQRVdBb2hdZVCeWdBic0P8Is7-AaZ5QTFAkR5KGg01xzNPzdaArns3gu-0mxmQYSN_cfE4QqAzJ4xMyUUzZyM9-tStBbn8I7_bSQRPc9Ytnk6HuHf_dpuAysNPH6zbyKXJlRRE91t4RZCHZdNox3839guerfp5M4-YEeyti7Ryf7BdayTWQxLiRDuHU3juexvoxYXYErVav6al9Zz0gyONylpwpvb3EckIQwsAGfUFjURym3-gDrrGynCXVC5k23CbEIH3FQEqr0hatStLtx-2Z-rFL_Dycws4AXs=w560-h617-no)
 2. 下載後點擊安裝檔案之後，勾選 "Add Python3.5 to PATH"，再按「Install Now >」。
 ![](/home/peter/卓騰語言科技/教育訓練/對外課程/2015-ESOE/擷取選取區域_20:33:26.png) 
 3. 安裝正在進行中，請稍候。
