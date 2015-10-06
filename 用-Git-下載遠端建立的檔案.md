@@ -13,7 +13,7 @@
 以下先說明第一種方式：
 
 1.啟動瀏覽器，登入你的 Github 帳號。並從右下角的專案連結進入 ESOE-CS101-2015 的專案裡：
-![](https://photos-3.dropbox.com/t/2/AABb9wfWL4jKPhafKFzV--aNAvXIsjt6v-Vo9k08eJyCaw/12/5964656/png/32x32/1/_/1/2/GitHub%20-%20Google%20Chrome_00%3A17%3A34.png/EIqNugQY-7wCIAcoBw/0eb3e6pPfMNpiyGcW3XXbL6mTQqqYmUA8bj-Ty5GL_g?size=1280x960&size_mode=2)
+![](blob:https%3A//drive.google.com/ddb96dc6-292b-4064-92ce-fa8d003fc81d)
 
 2.順利進入專案頁面後，應該長得像下圖的樣子。請找到右下角的 ssh 位址，並複製起來：
 ![](https://lh3.googleusercontent.com/BqRiKvwdAR_eC8XFofo7_M7WYsZk66hMkzuIvD3pvD7FpP6eJ8hZGot82M_pcXtvgLu3JxCrK403qwzk9EwjHUaFaM5_F_kYcTlmhdg0eTAujjZdqw0yBteUl4Zwoc0HChyMS3HOCHfkRhs8xleMod7UYzWJWKP1_MzwZN1ay1n_mKvg73sRrkqa7L8ETOUF4HZsKuNc5dkOPUGv451THjZ9LU6wrVyddWyCxgoA2GAMqRWVap3ynIdzoKU2KR04vu4QEofv4VsXZPfJfco6zb49hVmjM2MWyeub2P14H1bdKw5hbyDU_CwLGOw-QJ4eNIkYQt14AX0PZqh462TMeM2VcUmo9DRqUZjT6-65TpYOWgpwnZZyZpPhkb1ZuLoCz0FMHo6ZuLGCg0dIAWMLrow6ayykjwvi2fdeVZbOuWxflMpRwnTn9GfwJJAsvrZskaxnOLd4blzn1AQJ-Xepr1KsjmQn99GNUke-soustoMfxxEJmDw2-9dS95ubWHz7xfVdIcDlqSmh4U9AKxjUNVIGK5cU=s982-w982-h718-no)
