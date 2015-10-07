@@ -40,11 +40,9 @@
 ![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/WingIDE0014.png)
 
 4. 啟用授權碼。
-
 ![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/WingIDE0015.png)
 
 5. 授權碼啟用成功！
-
 ![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/WingIDE0016.png)
 
 6. 啟始頁面簡介：試著按按看鍵盤上排的 F1, F2 鍵，看看會有什麼變化。
