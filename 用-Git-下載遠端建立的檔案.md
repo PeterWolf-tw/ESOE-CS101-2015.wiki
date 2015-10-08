@@ -13,10 +13,10 @@
 以下先說明第一種方式：
 
 1.啟動瀏覽器，登入你的 Github 帳號。並從右下角的專案連結進入 ESOE-CS101-2015 的專案裡：
-![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/GitHub%20-%20Google%20Chrome_00%3A17%3A34.png)
+![](https://raw.githubusercontent.com/PeterWolf-tw/img/master/wiki_image/GitHub%20-%20Google%20Chrome_00%3A17%3A34.png)
 
 2.順利進入專案頁面後，應該長得像下圖的樣子。請找到右下角的 ssh 位址，並複製起來：
-![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/PeterWolf-tw-ESOE-CS101-2015%20-%20Google%20Chrome_00%3A17%3A50.png)
+![](https://raw.githubusercontent.com/PeterWolf-tw/img/master/wiki_image/PeterWolf-tw-ESOE-CS101-2015%20-%20Google%20Chrome_00%3A17%3A50.png)
 
 3.啟動 Git Shell![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/%E6%93%B7%E5%8F%96%E9%81%B8%E5%8F%96%E5%8D%80%E5%9F%9F_00%3A32%3A34.png)，輸入指令
 
