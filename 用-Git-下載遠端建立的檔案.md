@@ -18,13 +18,13 @@
 2.順利進入專案頁面後，應該長得像下圖的樣子。請找到右下角的 ssh 位址，並複製起來：
 ![](https://raw.githubusercontent.com/PeterWolf-tw/img/master/wiki_image/PeterWolf-tw-ESOE-CS101-2015%20-%20Google%20Chrome_00%3A17%3A50.png)
 
-3.啟動 Git Shell![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/%E6%93%B7%E5%8F%96%E9%81%B8%E5%8F%96%E5%8D%80%E5%9F%9F_00%3A32%3A34.png)，輸入指令
+3.啟動 Git Shell![](https://raw.githubusercontent.com/PeterWolf-tw/img/master/%E6%93%B7%E5%8F%96%E9%81%B8%E5%8F%96%E5%8D%80%E5%9F%9F_00%3A32%3A34.png)，輸入指令
 
 `git clone git@github.com:PeterWolf-tw/ESOE-CS101-2015.git`
 
 將遠端主機上的 ESOE-CS101-2015 專案的內容下載一份下來。你接著可以用 dir 來看一下目前的目錄下是不是多了一個叫 ESOE-CS101-2015 的目錄：
 
-![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/%E6%93%B7%E5%8F%96%E9%81%B8%E5%8F%96%E5%8D%80%E5%9F%9F_00%3A32%3A47.png)
+![](https://raw.githubusercontent.com/PeterWolf-tw/img/master/%E6%93%B7%E5%8F%96%E9%81%B8%E5%8F%96%E5%8D%80%E5%9F%9F_00%3A32%3A47.png)
 
 4.你可以依 ReadMe.txt 內容所描述的原則，新建一個你自己的檔案，檔名為「學號_test.py」。此處先以 ReadMe.txt 為例。我先利用文字編輯器編寫 ReadMe.txt 的內容後，在 Git Shell 中，輸入以下三個步驟的指令：
 
@@ -42,4 +42,4 @@
 
 表示將 ReadMe.txt 檔案上傳。
 
-![](https://raw.githubusercontent.com/PeterWolf-tw/ESOE-CS101-2015/master/wiki_image/%E6%93%B7%E5%8F%96%E9%81%B8%E5%8F%96%E5%8D%80%E5%9F%9F_00%3A46%3A39.png)
+![](https://raw.githubusercontent.com/PeterWolf-tw/img/master/%E6%93%B7%E5%8F%96%E9%81%B8%E5%8F%96%E5%8D%80%E5%9F%9F_00%3A46%3A39.png)
