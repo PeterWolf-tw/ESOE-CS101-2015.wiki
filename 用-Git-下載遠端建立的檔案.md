@@ -26,7 +26,10 @@
 
 ![](https://raw.githubusercontent.com/PeterWolf-tw/img/master/%E6%93%B7%E5%8F%96%E9%81%B8%E5%8F%96%E5%8D%80%E5%9F%9F_00%3A32%3A47.png)
 
-4.你可以依 ReadMe.txt 內容所描述的原則，新建一個你自己的檔案，檔名為「學號_test.py」。此處先以 ReadMe.txt 為例。我先利用文字編輯器編寫 ReadMe.txt 的內容後，在 Git Shell 中，輸入以下三個步驟的指令：
+4.你可以依 ReadMe.txt 內容所描述的原則，新建一個你自己的檔案，檔名為「學號_test.py」。需特別注意的是，這個「學號_test.py」的檔案，必需放在你的電腦中 ESOE-CS101-2015 專案目錄內。如果你是在別的目錄下新建這個「學號_test.py」的檔案，別忘了先將它移到你的電腦中 ESOE-CS101-2015 專案目錄內。
+![](https://raw.githubusercontent.com/PeterWolf-tw/img/master/HOWTO_movefiles.png)
+
+以下先以 ReadMe.txt 為例。我先利用文字編輯器編寫 ReadMe.txt 的內容後，在 Git Shell 中，輸入以下三個步驟的指令：
 
 `git add Readme.txt`
 
